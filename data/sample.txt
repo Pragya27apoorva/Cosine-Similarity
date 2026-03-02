@@ -1,0 +1,9 @@
+Cosine similarity is a mathematical technique used to measure the similarity between two vectors based on the cosine of the angle between them. In natural language processing, it is widely used to compare text documents, sentences, or words after they are converted into numerical vector representations.
+
+In text analysis, documents are often transformed into vectors using techniques such as Term Frequency–Inverse Document Frequency (TF-IDF) or word embeddings like Word2Vec. Once converted, cosine similarity is applied to determine how closely two pieces of text are related in terms of meaning. A cosine similarity value close to one indicates high similarity, while a value close to zero indicates low similarity.
+
+Cosine similarity is commonly used in applications such as semantic search, document clustering, recommendation systems, and plagiarism detection. It is particularly effective because it focuses on the orientation of vectors rather than their magnitude, making it suitable for text data where document length can vary.
+
+However, cosine similarity also has limitations. It does not consider word order or sentence structure and may fail to capture deep contextual meaning when simple vector representations are used. Despite these limitations, cosine similarity remains a popular and efficient method for measuring similarity in text-based systems.
+
+This project explores how cosine similarity behaves when applied to words and sentences and analyzes how changes in vocabulary or sentence structure affect similarity scores.

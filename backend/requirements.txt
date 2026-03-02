@@ -1,0 +1,10 @@
+flask
+flask-cors
+nltk
+scikit-learn
+gensim
+matplotlib
+seaborn
+numpy
+pandas
+PyPDF2
